@@ -1,0 +1,23 @@
+{
+    "name": "xd/raknet-php",
+    "description": "RakNet protocol implementation (server + client) in PHP, following the protocol documented at minecraft.wiki/w/RakNet. Repo: RakNet-php",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1",
+        "ext-sockets": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "RakNet\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "RakNet\\Tests\\": "tests/"
+        }
+    }
+}
